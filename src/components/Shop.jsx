@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom'
 import { money, products } from '../data/products'
 import { useTitle } from '../hooks/useTitle'
 
+
+
 export function Shop({ addToCart }) {
   useTitle('Sklep')
   return (
