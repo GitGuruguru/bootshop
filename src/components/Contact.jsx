@@ -15,6 +15,7 @@ export function Contact() {
     setOpened(true)
   }
 
+  
   return (
     <section className="contact-page page">
       <div className="page-title"><h1>KONTAKT</h1><span>Odpowiadamy bez filtrów.</span></div>
