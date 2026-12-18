@@ -28,7 +28,7 @@ export default function App() {
   const cartCount = Object.values(cart).reduce((sum, qty) => sum + qty, 0)
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || '/'}>
       <ScrollTop />
       <Layout cartCount={cartCount}>
         <Routes>

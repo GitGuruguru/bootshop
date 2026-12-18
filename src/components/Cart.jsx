@@ -80,7 +80,7 @@ export function Cart({ cart, setCart }) {
       {showSecret && (
         <div className="secret-overlay" role="dialog" aria-modal="true" aria-label="Sekretne gratulacje">
           <div className="secret-content">
-            <img src="/assets/secret.webp" alt="Sekretny kot" />
+            <img src={`${import.meta.env.BASE_URL}assets/secret.webp`} alt="Sekretny kot" />
             <h2>congrats on buying nothing</h2>
             <div className="secret-content__actions">
               <button type="button" onClick={() => setShowSecret(false)}>Zamknij</button>

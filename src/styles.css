@@ -968,7 +968,7 @@ main :is(p, h1, h2, h3, small, label) {
 }
 
 .secret-overlay {
-  background: url("/assets/hypnosis.avif") center / cover no-repeat;
+  background: url("../public/assets/hypnosis.avif") center / cover no-repeat;
   background-position: center;
   overflow: auto;
 }

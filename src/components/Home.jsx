@@ -12,7 +12,7 @@ export function Home() {
         <div className="hero__meta"><span>WARSZTAT CYFROWY / 2026</span><span>PL / EU</span></div>
         <h1>RÓB<br /><em>RZECZY.</em></h1>
         <div className="hero__image">
-          <img src="/assets/bambu-lab-p1s-drukarka-3d.webp" alt="Drukarka 3D Bambu Lab" />
+          <img src={`${import.meta.env.BASE_URL}assets/bambu-lab-p1s-drukarka-3d.webp`} alt="Drukarka 3D Bambu Lab" />
           <div className="hero__stamp">DRUKUJ<br />COŚ</div>
         </div>
         <div className="hero__copy">
@@ -45,7 +45,7 @@ export function Home() {
           <p>Od pomysłu na serwetce do działającego prototypu w kilka godzin.</p>
         </article>
         <article className="landing-panel landing-panel--image">
-          <img loading="lazy" src="/assets/drukarka-3d-bambu-lab-a2l.webp" alt="Drukarka 3D w warsztacie" />
+          <img loading="lazy" src={`${import.meta.env.BASE_URL}assets/drukarka-3d-bambu-lab-a2l.webp`} alt="Drukarka 3D w warsztacie" />
           <span className="landing-panel__caption">Warsztat / biuro / fablab</span>
         </article>
         <article className="landing-panel landing-panel--acid">
@@ -74,7 +74,7 @@ export function Home() {
       <section className="manifest">
         <div className="manifest__number">01</div>
         <div className="manifest__text"><h2>NIC NIE<br />ZOSTAJE<br /><em>WIRTUALNE.</em></h2><p>Nie sprzedajemy gadżetów do szuflady. Dobieramy maszyny do realnych pomysłów i pracy.</p></div>
-        <img loading="lazy" src="/assets/drukarka-3d-original-prusa-xl-5-glowic-zmontowana-critical-infrastructure-edition.webp" alt="Prusa XL" />
+        <img loading="lazy" src={`${import.meta.env.BASE_URL}assets/drukarka-3d-original-prusa-xl-5-glowic-zmontowana-critical-infrastructure-edition.webp`} alt="Prusa XL" />
       </section>
     </>
   )
