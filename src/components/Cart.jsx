@@ -1,23 +1,18 @@
 import { useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { money, productById } from '../data/products'
 import { useTitle } from '../hooks/useTitle'
 
 export function Cart({ cart, setCart }) {
   useTitle('Koszyk')
-  const navigate = useNavigate()
   const [confirmStep, setConfirmStep] = useState(null)
-  const [showSecret, setShowSecret] = useState(false)
   const entries = Object.entries(cart).filter(([id]) => productById[id])
   const count = entries.reduce((sum, [, qty]) => sum + qty, 0)
   const total = entries.reduce((sum, [id, qty]) => sum + productById[id].price * qty, 0)
 
   const confirmYes = () => {
     if (confirmStep === 1) setConfirmStep(2)
-    if (confirmStep === 2) {
-      setConfirmStep(null)
-      setShowSecret(true)
-    }
+    if (confirmStep === 2) setConfirmStep(null)
   }
 
   const changeQty = (id, delta) => setCart(current => {
@@ -77,18 +72,6 @@ export function Cart({ cart, setCart }) {
         </div>
       )}
 
-      {showSecret && (
-        <div className="secret-overlay" role="dialog" aria-modal="true" aria-label="Sekretne gratulacje">
-          <div className="secret-content">
-            <img src={`${import.meta.env.BASE_URL}assets/secret.webp`} alt="Sekretny kot" />
-            <h2>congrats on buying nothing</h2>
-            <div className="secret-content__actions">
-              <button type="button" onClick={() => setShowSecret(false)}>Zamknij</button>
-              <button type="button" onClick={() => navigate('/')}>Wróć na stronę główną</button>
-            </div>
-          </div>
-        </div>
-      )}
     </section>
   )
 }

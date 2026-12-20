@@ -912,8 +912,7 @@ main :is(p, h1, h2, h3, small, label) {
   cursor: pointer;
 }
 
-.confirm-overlay,
-.secret-overlay {
+.confirm-overlay {
   position: fixed;
   inset: 0;
   z-index: 100;
@@ -952,8 +951,7 @@ main :is(p, h1, h2, h3, small, label) {
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
-.confirm-modal__actions button,
-.secret-content button {
+.confirm-modal__actions button {
   height: 52px;
   border: 2px solid var(--ink);
   background: var(--paper);
@@ -965,47 +963,6 @@ main :is(p, h1, h2, h3, small, label) {
 }
 .confirm-modal__actions button:first-child {
   background: var(--orange);
-}
-
-.secret-overlay {
-  background: url("../public/assets/hypnosis.avif") center / cover no-repeat;
-  background-position: center;
-  overflow: auto;
-}
-.secret-content {
-  width: min(720px, 100%);
-  display: grid;
-  justify-items: center;
-  gap: 18px;
-  text-align: center;
-}
-.secret-content img {
-  width: min(420px, 80vw);
-  max-height: 55vh;
-  object-fit: contain;
-  animation: secret-spin 1.4s linear infinite;
-}
-.secret-content h2 {
-  margin: 0;
-  font-size: clamp(42px, 8vw, 86px);
-  line-height: 0.82;
-  letter-spacing: -0.06em;
-  text-transform: uppercase;
-}
-.secret-content button {
-  min-width: 180px;
-  background: var(--acid);
-}
-.secret-content__actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-@keyframes secret-spin {
-  to {
-    transform: rotate(360deg);
-  }
 }
 .contact-grid {
   display: grid;
